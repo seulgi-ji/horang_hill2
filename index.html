@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>호랑가시나무 게스트하우스</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/common.css">
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <h1><a href="./index.html"><img src="./images/logo.png" alt="호랑가시나무게스트하우스"></a></h1>
+            <nav>
+                <ul id="gnb">
+                    <li><a href="#">호랑가시나무언덕 소개</a>
+                        <ul class="gnb_depth2">
+                            <li><a href="#">숙소 소개/시설 안내</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">라운지</a></li>
+                                    <li><a href="#">주방</a></li>
+                                    <li><a href="#">옥상테라스</a></li>
+                                </ul><!-- e:depth3 소개 -->
+                            </li>
+                        </ul><!-- e:depth2 소개 -->
+                    </li>
+                    <li><a href="#">객실소개</a>
+                        <ul class="gnb_depth2">
+                            <li><a href="#">Standard</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">상세정보 및 비치품 목록</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Deluxe</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">상세정보 및 비치품 목록</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Dormitory</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">상세정보 및 비치품 목록</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">예약안내</a>
+                        <ul class="gnb_depth2">
+                            <li><a href="#">실시간 예약</a></li>
+                            <li><a href="#">예약 확인/취소</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">예약 조회</a></li>
+                                    <li><a href="#">취소 신청</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">이용 규정 및 환불 정책</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">오시는길</a>
+                        <ul class="gnb_depth2">
+                            <li><a href="#">오시는 길</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">도보/대중 교통 경로</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">주변 정보</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">고객센터</a>
+                        <ul class="gnb_depth2">
+                            <li><a href="#">공지사항</a></li>
+                            <li><a href="#">이벤트</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">진행 중 이벤트</a></li>
+                                    <li><a href="#">종료 이벤트</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">이용 후기</a></li>
+                            <li><a href="#">Q&A</a>
+                                <ul class="gnb_depth3">
+                                    <li><a href="#">자주 묻는 질문</a></li>
+                                    <li><a href="#">1대1 문의</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <!-- 1. Hero배너 + 검색폼 -->
+            <div id="hero_bnr">
+                <div class="ad_txt">
+                    <p>자연과 힐링이 공존하는 곳</p>
+                    <h1>호랑가시나무언덕 게스트하우스로 오세요</h1>
+                </div>
+                <!-- action 객실, 날짜, 인원 정보를 저장할 서버위치 -->
+                <!-- method 객실, 날짜, 인원 정보에 대한 보안 여부(post 보안함) -->
+                <form action="#" method="get" id="reservation_form">
+                    <div class="room">
+                        <h2>객실</h2>
+                        <div class="room_type">
+                            <a href="#">
+                                <span class="name">포사이드방<span>(2/3인)</span></span>
+                                <img src="./images/arrow.png" alt="">
+                            </a>
+                            <div class="room_open">
+                                <a href="#"><span class="name">서로득방<span>(3/4인)</span></span></a>
+                                <a href="#"><span class="name">서서평방VIP<span>(1/2인)</span></span></a>
+                            </div>
+                        </div>
+                        <!-- <p>
+                            <select name="room_type" id="room_type">
+                                <option value="type1">포사이드방(2/3인)</option>
+                                <option value="type2">서로득방(3/4인)</option>
+                                <option value="type3">서서평방VIP(1/2인)</option>
+                            </select>
+                        </p> -->
+                    </div>
+                    <div class="check_in_out">
+                        <div class="in">
+                            <h2>체크인</h2>
+                            <div class="chk_in">
+                                <a href="#">
+                                    <span class="date">2026-02-20</span>
+                                    <img src="./images/arrow.png" alt="">
+                                </a>
+                            </div>
+                            <!-- <p>
+                                <input type="date"
+                                value="2026-01-28"
+                                min="2026-01-28"
+                                max="2026-02-10"
+                                name="in_date" id="in_date"
+                                >
+                            </p> -->
+                        </div>
+                        <div class="day">
+                            <img src="./images/moon.png" alt="">
+                            <em>10박</em>
+                        </div>
+                        <div class="out">
+                            <h2>체크아웃</h2>
+                            <div class="chk_out">
+                                <a href="#">
+                                    <span class="date">2026-02-30</span>
+                                    <img src="./images/arrow.png" alt="">
+                                </a>
+                            </div>
+                            <!-- <p>
+                                <input type="date"
+                                value="2026-01-29"
+                                min="2026-01-29"
+                                max="2026-02-15"
+                                name="out_date" id="out_date"
+                                >
+                            </p> -->
+                        </div>
+                    </div>
+                    <div class="person">
+                        <h2>인원</h2>
+                        <ul class="number">
+                            <li>
+                                <button type="button" id="adult_add" class="number_btn"><img src="./images/add.png" alt="증가"></button>
+                                <span>
+                                    <label for="adult">성인</label>
+                                    <input type="number" id="adult" name="adult" value="1">
+                                </span>
+                                <button type="button" id="adult_remove" class="number_btn"><img src="./images/remove.png" alt="감소"></button>
+                            </li>
+                            <li>
+                                <button type="button" id="kid_add" class="number_btn"><img src="./images/add.png" alt="증가"></button>
+                                <span>
+                                    <label for="kid">어린이</label>
+                                    <input type="number" id="kid" name="kid" value="1">
+                                </span>
+                                <button type="button" id="kid_remove" class="number_btn"><img src="./images/remove.png" alt="감소"></button>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- 요소를 클릭 시 특정페이지로 바로 이동하면 <a> -->
+                    <!-- 요소를 클릭 시 조건에 따라 분기가 갈린다면 <button> -->
+                    <!-- 버튼 종류 : submit(서버전송), button(전송 포함 범용) -->
+                    <p><button type="submit" id="search_btn">검색</button></p>
+                </form>
+            </div>
+            <!-- 2. 양림동 호랑가시나무 소개 -->
+            <div id="intro_guest_bg"><!-- 배경 -->
+                <div id="intro_guest" class="container_layout"><!-- 콘텐츠틀 -->
+                    <h1>양림동과 호랑가시나무언덕</h1>
+                    <p>양림동은 20세기 초 서구 선교사들이 광주 최초의 근대식 학교와 병원 등을 설립하면서 본격적인 광주근대화가 시작된 곳으로 광주의 근대역사가 살아 숨 쉬는 역사문화마을입니다. 오랜 세월에도 불구하고 온전하게 보존된 서구식 건축물들과 전통 한옥이 공존하고 있어 광주에서 가장 이국적인 분위기를 느낄 수 있는 곳입니다.</p>
+                    <p><img src="./images/info_photo.jpg" alt=""></p>
+                </div>
+            </div>
+            <!-- 3. 관광지 소개 -->
+            <div id="intro_tourist" class="container_layout">
+                <h1>주변관광지</h1>
+                <p>호랑가시나무언덕 게스트하우스 외부 및 주변전경입니다.</p>
+                <ul class="contents">
+                    <li>
+                        <a href="#"><img src="./images/traval1.jpg" alt=""></a>
+                        <h2>윈스 브로우 홀</h2>
+                    </li>
+                    <li>
+                        <a href="#"><img src="./images/traval2.png" alt=""></a>
+                        <h2>양림동 문화마을</h2>
+                    </li>
+                    <li>
+                        <a href="#"><img src="./images/traval3.png" alt=""></a>
+                        <h2>오웬 기념관</h2>
+                    </li>
+                    <li>
+                        <a href="#"><img src="./images/traval4.png" alt=""></a>
+                        <h2>호랑가시나무언덕 기념관</h2>
+                    </li>
+                </ul>
+                <a href="#" class="more">더 많은 관광지 둘러보기</a>
+            </div>
+            <!-- 4. 객실 및 예약 안내 -->
+            <div id="room_reservation_bg">
+                <div id="room_reservation" class="container_layout">
+                    <h1>객실 및 예약 안내</h1>
+                    <p>각 방을 클릭하면 자세한 정보를 보실 수 있습니다. 가격은 성수기/비성수기 동일합니다. 자세한건 예약안내(실시간 예약하기)를 클릭하여 확인하세요.</p>
+                    <ul class="contents">
+                        <li class="content">
+                            <a href="#">
+                                <img src="./images/room1.jpg" alt="포사이드방">
+                                <div class="content1_txt">
+                                    <h2>포사이드방</h2>
+                                    <p>1층 2인(최대4인 방)<br>시원한 큰 창과 남향으로 햇빛이 잘들어오는 예쁜 방입니다.</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="./images/room2.jpg" alt="우월순방">
+                                <h2>우월순방</h2>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="./images/room3.jpg" alt="배유지방">
+                                <h2>배유지방</h2>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="./images/room4.jpg" alt="오웬방">
+                                <h2>오웬방</h2>
+                            </a>
+                        </li>
+                    </ul>
+                    <a href="#" class="more">실시간 예약하기</a>
+                </div>
+            </div>
+            <!-- 5. 게스트 하우스 찾아오시는 길 -->
+            <div id="guesthouse_map_bg">
+                <div id="guesthouse_map" class="container_layout">
+                    <div id="map_title">
+                        <h1>게스트 하우스 찾아오시는 길</h1>
+                        <p>예약문의 010-1234-5678</p>
+                    </div>
+                    <p class="map"><img src="./images/map.jpg" alt="map"></p>
+                    <div class="map_text">
+                        <h2>시내버스</h2>
+                        <p>1. 기독병원 정류장 → 게스트하우스 (도보 10분) <br>버스노선 : 금남55</p>
+                        <p>2. 양림휴먼시아2차 정류장 → 게스트하우스 (도보 30분) <br>버스노선 : 순환01, 진원17, 지원25, 봉선27, 문흥48, 금남59, 봉선76, 첨단95, 송정98, 화순217, 화순218, 화순218-1</p>
+                        <h2>지하철</h2>
+                        <p>3. 남광주역 3번 출구 → 게스트하우스 (도보 25분)</p>
+                        <p>4. 문화전당역 1, 3번 출구 → 게스트하우스 (도보 35분)</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p class="container_layout">
+                호랑가시나무언덕 게스트하우스, 주소 : 503-822 광주광역시 남구 양림동 230-1 / 전화 : 062-682-0976, 휴대전화 : 010-2056-4832, 팩스 : 062-653-0978<br>
+                2026 copyright &copy; 호랑가시나무게스트하우스 , All right reserved<br>
+                법인(단체명) : (주)아트주, 대표자 : 정헌기, 사업자등록번호 : 408-81-88664<br>
+                통신판매신고번호 : 2015-광주남구-0127 [사업자정보확인], 사업자 주소 : 광주광역시 남구 제중로 47번길 11(양림동, 2층)
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
